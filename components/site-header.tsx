@@ -48,12 +48,12 @@ export function SiteHeader() {
       <div className="mx-auto flex h-full w-full max-w-270 items-center justify-between gap-4 px-5">
         <a
           href="#hero"
-          aria-label="김하늘 홈으로 이동"
+          aria-label="최은혜 홈으로 이동"
           onClick={() => setOpen(false)}
           className="flex items-center gap-2 rounded-sm text-lg font-extrabold tracking-tight"
         >
           <span aria-hidden="true" className="size-2.5 rounded-full bg-primary" />
-          김하늘
+          최은혜
         </a>
 
         <button

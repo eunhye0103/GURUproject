@@ -13,10 +13,10 @@ export function HeroSection() {
             데이터사이언스학과 3학년
           </span>
           <h1 id="hero-title" className="text-[clamp(30px,5.2vw,54px)] leading-tight font-extrabold tracking-tighter text-balance">
-            데이터로 문제를 발견하고, <span className="text-primary">AI로 해결책을 만드는</span> 김하늘입니다
+            데이터에서 가치를 발견하고 <span className="text-primary">AI로 새로운 가능성을 만드는</span> 최은혜입니다.
           </h1>
-          <p className="max-w-130 text-[17px] text-pretty text-muted-foreground md:text-lg">
-            숫자 속에 숨어 있는 패턴을 찾아내고, 그것을 사람들이 실제로 쓸 수 있는 서비스로 연결하는 일에 관심이 많습니다.
+          <p className="max-w-130 text-[17px] text-pretty break-keep text-muted-foreground md:text-lg">
+            서울여자대학교 데이터사이언스학과 3학년으로, 데이터 분석과 인공지능, 웹 서비스 개발에 관심을 가지고 공부하고 있습니다.
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="#projects" className={cn(btnPrimary, 'flex-auto md:flex-none')}>
@@ -38,7 +38,7 @@ export function HeroSection() {
             aria-hidden="true"
             className="grid size-18 place-items-center rounded-[22px] bg-primary text-[28px] font-extrabold text-primary-foreground"
           >
-            하
+            은
           </div>
           <dl className="flex flex-col">
             {profileFacts.map((fact) => (
