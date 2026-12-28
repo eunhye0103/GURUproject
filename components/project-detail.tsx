@@ -26,13 +26,13 @@ export function ProjectDetail({ project, next }: { project: Project; next?: Proj
 
       <div className="grid gap-5 lg:grid-cols-3">
         <div className={blockClass}>
-          <h4 className={blockTitle}>문제 정의</h4>
-          <p className={blockText}>{project.problem}</p>
+          <h4 className={blockTitle}>프로젝트 개요</h4>
+          <p className={blockText}>{project.overview}</p>
         </div>
         <div className={blockClass}>
-          <h4 className={blockTitle}>분석 방법</h4>
+          <h4 className={blockTitle}>분석 내용</h4>
           <ul className="flex flex-col gap-1.5">
-            {project.methods.map((m) => (
+            {project.analysis.map((m) => (
               <li key={m} className={cn(blockText, 'flex gap-2.5')}>
                 <span aria-hidden="true" className="mt-2.5 size-1.5 shrink-0 rounded-full bg-primary" />
                 {m}
@@ -41,8 +41,17 @@ export function ProjectDetail({ project, next }: { project: Project; next?: Proj
           </ul>
         </div>
         <div className={blockClass}>
-          <h4 className={blockTitle}>결과와 배운 점</h4>
-          <p className={blockText}>{project.result}</p>
+          <h4 className={blockTitle}>주요 기술</h4>
+          <ul aria-label={`${project.title} 주요 기술`} className="flex flex-wrap gap-2">
+            {project.tech.map((t) => (
+              <li
+                key={t}
+                className="rounded-full border bg-background px-3 py-1.5 text-sm font-semibold break-keep text-foreground"
+              >
+                {t}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 

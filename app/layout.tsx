@@ -3,13 +3,13 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: '김하늘 | 데이터사이언스학과 3학년 자기소개',
+  title: '최은혜 | 서울여자대학교 데이터사이언스학과 자기소개',
   description:
-    '데이터로 문제를 발견하고 AI로 해결책을 만드는 데이터사이언스학과 3학년 김하늘(가상 인물)의 자기소개 페이지입니다.',
+    '데이터에서 가치를 발견하고 AI로 새로운 가능성을 만드는 서울여자대학교 데이터사이언스학과 3학년 최은혜의 자기소개 페이지입니다.',
   generator: 'v0.app',
   openGraph: {
-    title: '김하늘 | 데이터사이언스학과 3학년',
-    description: '데이터로 문제를 발견하고, AI로 해결책을 만드는 김하늘입니다.',
+    title: '최은혜 | 데이터사이언스학과 3학년',
+    description: '데이터에서 가치를 발견하고 AI로 새로운 가능성을 만드는 최은혜입니다.',
     locale: 'ko_KR',
     type: 'website',
   },

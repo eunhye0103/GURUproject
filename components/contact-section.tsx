@@ -21,13 +21,13 @@ export function ContactSection() {
               맨 위로
             </a>
           </div>
-          <p className="mt-5 text-sm text-muted-foreground">※ 이 페이지의 이름, 학교, 연락처는 모두 가상의 정보입니다.</p>
+          <p className="mt-5 text-sm text-muted-foreground">※ 개인정보 보호를 위해 실제 전화번호와 개인 이메일은 공개하지 않습니다.</p>
         </Reveal>
 
         <Reveal delay={80} className="flex min-w-0 flex-col gap-3.5">
           <p role="note" className="flex items-start gap-3 rounded-md bg-accent px-5 py-4.5 text-sm text-accent-foreground">
             <strong className="shrink-0">실습용</strong>
-            <span>아래 연락처는 실습을 위한 가상 주소입니다. 메일 앱은 열리지만 실제로 전달되지는 않습니다.</span>
+            <span>아래 이메일은 실습용 예시 주소입니다. 메일 앱은 열리지만 실제로 전달되지는 않습니다.</span>
           </p>
           <a href={`mailto:${EMAIL}`} className={cn(cardBase, cardHover, 'group flex items-center gap-4 px-5.5 py-5 md:px-5.5 md:py-5')}>
             <span aria-hidden="true" className="grid size-12 shrink-0 place-items-center rounded-[14px] bg-accent text-primary">
